@@ -1,0 +1,12 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
+DM_2026_Dataset/
+results/
+*.ttf
+*.ttc
+*.pdf
+.env
